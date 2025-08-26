@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_data            
+    database: AJ_DB_01     
+    schema: AJ_SCH_01      
+    tables:
+      - name: product_catalog

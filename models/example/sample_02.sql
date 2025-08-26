@@ -1,0 +1,1 @@
+select * from aj_db_01.aj_sch_01.product_catalog
